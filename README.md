@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-dark.svg"><img src="assets/banniere-light.svg" width="100%" alt="MaiTox. Student at 42."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-dark.svg"><img src="assets/banniere-light.svg" width="100%" alt="MaiTox. Student at 42. The number 42 drawn in pixels comes alive as Conway's Game of Life."></picture>
 
 Hi, I'm MaiTox. I build Cuter Intra, a browser extension that improves the 42 Intra, and AFE, an invoicing app for freelancers.
 
